@@ -1,0 +1,25 @@
+{
+  "name": "nexe-studio",
+  "version": "1.0.0",
+  "description": "NEXE 创作台 · 麦田七平台手动发布整合版",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "bin": {
+    "maitian": "src/hub.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wyu37433/nexe-studio.git"
+  },
+  "private": true,
+  "scripts": {
+    "start": "node src/studio.mjs",
+    "demo": "node src/demo.mjs",
+    "test": "node --test tests/*.test.mjs publisher/tests/*.test.mjs",
+    "login": "node src/hub.mjs login",
+    "monitor": "node src/hub.mjs daemon"
+  }
+}

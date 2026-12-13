@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#f6f4eb" />
+    <title>NEXE 创作台 · 七平台数据总览</title>
+    <link href="./studio.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <a href="#home" class="brand"
+        ><svg viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="4" />
+          <path
+            d="M7 31L15 12L26 24L33 8"
+            stroke="white"
+            stroke-width="4"
+            fill="none"
+          /></svg
+        >NEXE / 创作台</a
+      >
+      <nav>
+        <a href="#home">总览</a><a href="#review">单期复盘</a
+        ><a href="#plan">分发计划</a>
+      </nav>
+      <div class="tools">
+        <span id="mode">读取中</span
+        ><a
+          href="https://github.com/wyu37433/nexe-studio"
+          class="dark"
+          target="_blank"
+          rel="noopener"
+          >GitHub ↗</a
+        >
+      </div>
+    </header>
+    <main>
+      <div class="title">
+        <h1>创作总览</h1>
+        <select aria-label="筛选平台" id="platform">
+          <option value="">全部平台</option>
+        </select>
+      </div>
+      <div id="content" aria-live="polite">正在读取工作台…</div>
+    </main>
+    <footer>
+      <a
+        href="https://github.com/CzzzzzzJ/mdldm-maitian"
+        target="_blank"
+        rel="noopener"
+        >基于麦田开源项目 ↗</a
+      >
+      <div id="links"></div>
+    </footer>
+    <script type="module" src="./studio.js"></script>
+  </body>
+</html>
